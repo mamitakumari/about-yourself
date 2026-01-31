@@ -1,1 +1,2 @@
 # about-yourself
+My name is mamita kumari .I am a graduate student from Marwari college Ranchi. I am hard -working  and  punctual person to achieve my goal . My Professional skills are DATA ENTRY ,BASIC KNOWLEDGE OF COMPUTER , COMMUNICATION SKILLS , QUICK LEARNER AND EXPLORING NEW SKILLS.I am Fresher and seeking for a job . To secure a responsible position where I am utilize my skill , learn new things and contribute to the growth of the organization .
